@@ -20,6 +20,7 @@ const UI_STRINGS = {
     skillSearchLabel: "Filter skills",
     skillSearchPlaceholder: "Filter skills (e.g. BigQuery, API, UAT)...",
     sectionExperience: "Work Experience",
+    activeRoleBadge: "Current Role",
     sectionEducation: "Education",
     sectionLanguages: "Languages",
     footerNote: "Zaki Prasasti · Online Resume",
@@ -41,6 +42,7 @@ const UI_STRINGS = {
     skillSearchLabel: "Cari keahlian",
     skillSearchPlaceholder: "Cari keahlian (mis. BigQuery, API, UAT)...",
     sectionExperience: "Pengalaman Kerja",
+    activeRoleBadge: "Peran Aktif",
     sectionEducation: "Pendidikan",
     sectionLanguages: "Bahasa",
     footerNote: "Zaki Prasasti · Resume Online",
@@ -183,30 +185,7 @@ const RESUME_DATA = {
   },
   experience: [
     {
-      category: "loyalty-payment",
-      period: { en: "April 2026 – January 2027", id: "April 2026 – Januari 2027" },
-      title: { en: "Technical Product Manager", id: "Technical Product Manager" },
-      company: "PT Trimegah Karya Pratama Tbk (Ultra Loyalty) — Jakarta, Indonesia",
-      summary: {
-        en: "Led the end-to-end project lifecycle from planning through handover, coordinating cross-divisional teams and managing scope, resources, budgets, and delivery risks to meet business targets on schedule. Served as the primary liaison between business stakeholders and technical teams while guiding delivery strategy and quality alignment.",
-        id: "Memimpin siklus proyek end-to-end dari perencanaan hingga serah terima, mengoordinasikan tim lintas divisi serta mengelola cakupan, sumber daya, anggaran, dan risiko pengiriman agar target bisnis tercapai tepat waktu. Menjadi penghubung utama antara pemangku kepentingan bisnis dan tim teknis sekaligus mengarahkan strategi delivery dan kualitas.",
-      },
-      bullets: {
-        en: [
-          { text: "Led the transformation and unification of Bank BNI's loyalty systems through the comprehensive migration of BNI POIN+ (Savings/Debit) and BNI Rewards Points / BRP (Credit Cards) into a unified WondrPoin ecosystem within the wondr by BNI app." },
-          { lead: "Multi-Silo Data Synchronization:", text: "Consolidated separate point databases from credit card (BRP) and savings (POIN+) systems into a single customer account (Single Customer View)." },
-          { lead: "Business Rules Synchronization:", text: "Oversaw implementation of the legacy-to-WondrPoints conversion formula to ensure fairness to customers and profitability for the bank." },
-          { lead: "Risk Management & Testing:", text: "Directed rigorous Data Migration Testing and User Acceptance Testing (UAT) validation to prevent point-balance discrepancies at go-live." },
-        ],
-        id: [
-          { text: "Memimpin transformasi dan penyatuan sistem loyalitas Bank BNI melalui migrasi menyeluruh BNI POIN+ (Tabungan/Debit) dan BNI Rewards Points / BRP (Kartu Kredit) ke ekosistem terpadu WondrPoin di dalam aplikasi wondr by BNI." },
-          { lead: "Sinkronisasi Data Multi-Silo:", text: "Mengkonsolidasikan basis data poin terpisah dari sistem kartu kredit (BRP) dan tabungan (POIN+) ke dalam satu akun nasabah terpadu (Single Customer View)." },
-          { lead: "Sinkronisasi Aturan Bisnis:", text: "Mengawasi implementasi formula konversi poin lama ke WondrPoints untuk memastikan keadilan bagi nasabah dan profitabilitas bagi bank." },
-          { lead: "Manajemen Risiko & Pengujian:", text: "Mengarahkan pengujian Data Migration Testing dan validasi UAT secara ketat guna mencegah selisih saldo poin saat go-live." },
-        ],
-      },
-    },
-    {
+      isCurrent: true,
       category: "loyalty-payment",
       period: { en: "Oct 2024 – Present", id: "Okt 2024 – Sekarang" },
       title: { en: "Lead IT Planning & Delivery", id: "Lead IT Planning & Delivery" },
@@ -227,6 +206,30 @@ const RESUME_DATA = {
           { text: "Membangun data warehouse berbasis cloud di Google BigQuery menggunakan kerangka kerja ETL modern untuk pelaporan dan analisis data perusahaan yang lebih cepat dan andal." },
           { text: "Melakukan onboarding mitra enterprise ke Ultra Loyalty Reward Solution melalui integrasi standalone dan API, termasuk MRT Jakarta, Ichigosan, Sour Sally Group, Tasa Group, Sucorinvest, Emilia Cucina, dan Core Pilates." },
           { text: "Membangun kemitraan dan integrasi teknis dengan ekosistem ESB POS serta BCA Android Point of Sale (APOS) untuk pengalaman transaksi voucher dan loyalitas yang mulus." },
+        ],
+      },
+    },
+    {
+      category: "loyalty-payment",
+      period: { en: "April 2026 – January 2027", id: "April 2026 – Januari 2027" },
+      title: { en: "Technical Product Manager", id: "Technical Product Manager" },
+      company: "PT Trimegah Karya Pratama Tbk (Ultra Loyalty) — Jakarta, Indonesia",
+      summary: {
+        en: "Led the end-to-end project lifecycle from planning through handover, coordinating cross-divisional teams and managing scope, resources, budgets, and delivery risks to meet business targets on schedule. Served as the primary liaison between business stakeholders and technical teams while guiding delivery strategy and quality alignment.",
+        id: "Memimpin siklus proyek end-to-end dari perencanaan hingga serah terima, mengoordinasikan tim lintas divisi serta mengelola cakupan, sumber daya, anggaran, dan risiko pengiriman agar target bisnis tercapai tepat waktu. Menjadi penghubung utama antara pemangku kepentingan bisnis dan tim teknis sekaligus mengarahkan strategi delivery dan kualitas.",
+      },
+      bullets: {
+        en: [
+          { text: "Led the transformation and unification of Bank BNI's loyalty systems through the comprehensive migration of BNI POIN+ (Savings/Debit) and BNI Rewards Points / BRP (Credit Cards) into a unified WondrPoin ecosystem within the wondr by BNI app." },
+          { lead: "Multi-Silo Data Synchronization:", text: "Consolidated separate point databases from credit card (BRP) and savings (POIN+) systems into a single customer account (Single Customer View)." },
+          { lead: "Business Rules Synchronization:", text: "Oversaw implementation of the legacy-to-WondrPoints conversion formula to ensure fairness to customers and profitability for the bank." },
+          { lead: "Risk Management & Testing:", text: "Directed rigorous Data Migration Testing and User Acceptance Testing (UAT) validation to prevent point-balance discrepancies at go-live." },
+        ],
+        id: [
+          { text: "Memimpin transformasi dan penyatuan sistem loyalitas Bank BNI melalui migrasi menyeluruh BNI POIN+ (Tabungan/Debit) dan BNI Rewards Points / BRP (Kartu Kredit) ke ekosistem terpadu WondrPoin di dalam aplikasi wondr by BNI." },
+          { lead: "Sinkronisasi Data Multi-Silo:", text: "Mengkonsolidasikan basis data poin terpisah dari sistem kartu kredit (BRP) dan tabungan (POIN+) ke dalam satu akun nasabah terpadu (Single Customer View)." },
+          { lead: "Sinkronisasi Aturan Bisnis:", text: "Mengawasi implementasi formula konversi poin lama ke WondrPoints untuk memastikan keadilan bagi nasabah dan profitabilitas bagi bank." },
+          { lead: "Manajemen Risiko & Pengujian:", text: "Mengarahkan pengujian Data Migration Testing dan validasi UAT secara ketat guna mencegah selisih saldo poin saat go-live." },
         ],
       },
     },
@@ -450,9 +453,9 @@ function renderExperienceFilters() {
 
 function renderExperience() {
   const container = document.getElementById("experience-list");
-  const roles = RESUME_DATA.experience.filter(
-    (role) => state.filter === "all" || role.category === state.filter
-  );
+  const roles = RESUME_DATA.experience
+    .filter((role) => state.filter === "all" || role.category === state.filter)
+    .sort((a, b) => Number(Boolean(b.isCurrent)) - Number(Boolean(a.isCurrent)));
 
   container.innerHTML = roles
     .map((role) => {
@@ -462,14 +465,20 @@ function renderExperience() {
         )
         .join("");
 
+      const cardClass = role.isCurrent ? "role-card role-card--current" : "role-card";
+      const activeBadge = role.isCurrent
+        ? `<span class="role-badge-active"><span class="status-dot" aria-hidden="true"></span>${UI_STRINGS[state.lang].activeRoleBadge}</span>`
+        : "";
+
       return `
-        <article class="role-card">
+        <article class="${cardClass}">
           <div class="role-top">
             <div>
               <h3 class="role-title">${role.title[state.lang]}</h3>
               <div class="role-company">${role.company}</div>
             </div>
             <div class="role-meta">
+              ${activeBadge}
               <span class="role-period">${role.period[state.lang]}</span>
             </div>
           </div>

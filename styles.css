@@ -526,6 +526,12 @@ html[data-theme="dark"] .icon-moon {
   box-shadow: var(--shadow-sm);
 }
 
+.role-card--current {
+  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+  border-left: 3.5px solid var(--accent);
+  background: linear-gradient(180deg, var(--accent-soft) 0%, var(--surface) 96px);
+}
+
 .role-top {
   display: flex;
   align-items: flex-start;
@@ -550,9 +556,26 @@ html[data-theme="dark"] .icon-moon {
 
 .role-meta {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 4px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.role-badge-active {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--dot-green) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--dot-green) 35%, transparent);
+  color: var(--dot-green);
+  white-space: nowrap;
 }
 
 .role-period {
@@ -728,6 +751,7 @@ html[data-theme="dark"] .icon-moon {
 
   .role-meta {
     align-items: flex-start;
+    justify-content: flex-start;
   }
 
   .search-wrap {
@@ -805,6 +829,10 @@ html[data-theme="dark"] .icon-moon {
   .role-card {
     padding: 12px 14px;
     display: block !important;
+  }
+
+  .role-card--current {
+    border-left: 2.5pt solid #1d4ed8 !important;
   }
 
   .timeline {
